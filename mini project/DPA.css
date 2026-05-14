@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #8fecd5, #7cc9e7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    width: 450px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px rgba(0,0,0.2);
+    text-align: center;
+}
+
+h1{
+    color: #333;
+}
+
+#affirmation{
+    margin-top: 25px;
+    font-size: 20px;
+    color: #444;
+    line-height: 1.6;
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+button{
+    margin-top: 25px;
+    padding: 12px 20px;
+    border: none;
+    background-color: #8feec6;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color: #9ceea7;
+}
